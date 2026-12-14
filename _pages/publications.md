@@ -24,7 +24,7 @@ Conditionally accepted at _American Economic Review_, [Link](https://rileyleague
 
 ### [Administrative Fragmentation in Health Care](https://rileyleague.github.io/publications/AdminFragmentation)
 with Maggie Shi \
-Revise & Resubmit at _Journal of Public Economics_, [Link](https://rileyleague.github.io/files/w33863.pdf)
+Accepted at _Journal of Public Economics_, [Link](https://rileyleague.github.io/files/w33863.pdf)
 
 **Takeaway:** A large reduction in administrative fragmentation in Medicare led to no change in administrative costs or care utilization.
 
